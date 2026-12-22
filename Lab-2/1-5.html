@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSS Box Model Demonstration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        h2 {
+            color: #333333;
+            text-align: center;
+        }
+
+        /* 2.1: Three adjacent divs */
+        .box {
+            width: 160px;
+            height: 90px;
+            padding: 15px;
+            margin: 12px;
+            border: 3px solid;
+            text-align: center;
+        }
+
+        .box1 {
+            border-color: purple;
+            background-color: #f2e6ff;
+        }
+
+        .box2 {
+            border-color: teal;
+            background-color: #e0ffff;
+        }
+
+        .box3 {
+            border-color: orange;
+            background-color: #fff0d9;
+        }
+
+        /* 2.3: Inline-block */
+        .inline-container .box {
+            display: inline-block;
+        }
+
+        /* 2.4: Rounded corners */
+        .rounded {
+            border-radius: 25px;
+        }
+
+        /* 2.5: Box sizing */
+        .content-box {
+            box-sizing: content-box;
+            width: 160px;
+            padding: 20px;
+            border: 5px solid purple;
+            margin: 10px;
+            background-color: #f2e6ff;
+        }
+
+        .border-box {
+            box-sizing: border-box;
+            width: 160px;
+            padding: 20px;
+            border: 5px solid teal;
+            margin: 10px;
+            background-color: #e0ffff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Display and Box Model Properties</h1>
+
+    <!-- 2.1: Three divs -->
+    <h2>Exercise 1: Creating Three Boxes</h2>
+
+    <div class="box box1">First Box</div>
+    <div class="box box2">Second Box</div>
+    <div class="box box3">Third Box</div>
+
+    <!-- Exercise 2: Padding and Margin -->
+    <h2>Exercise 2: Understanding Padding and Margin</h2>
+
+    <div class="box box1">
+        CSS Spacing
+    </div>
+
+    <h2>Exercise 3: Different Display Properties</h2>
+
+    <h3>Display: Block</h3>
+    <div class="box box1">Block Element 1</div>
+    <div class="box box2">Block Element 2</div>
+    <div class="box box3">Block Element 3</div>
+
+    <h3>Display: Inline</h3>
+
+    <div style="display:inline; border:3px solid purple;">
+        Inline Element 1
+    </div>
+
+    <div style="display:inline; border:3px solid teal;">
+        Inline Element 2
+    </div>
+
+    <div style="display:inline; border:3px solid orange;">
+        Inline Element 3
+    </div>
+
+    <h3>Display: Inline-block</h3>
+
+    <div class="inline-container">
+        <div class="box box1">Inline Block 1</div>
+        <div class="box box2">Inline Block 2</div>
+        <div class="box box3">Inline Block 3</div>
+    </div>
+
+    <h2>Exercise 4: Applying Border Radius</h2>
+
+    <div class="box box1">Square Corners</div>
+    <div class="box box2 rounded">Curved Corners</div>
+
+    <h2>Exercise 5: Comparing Box Sizing</h2>
+
+    <div class="content-box">
+        Content Box Model
+    </div>
+
+    <div class="border-box">
+        Border Box Model
+    </div>
+
+</body>
+</html>

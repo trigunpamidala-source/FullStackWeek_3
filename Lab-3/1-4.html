@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Lab-3: CSS Positioning and Float</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding-top: 70px;
+            background-color: #fafafa;
+        }
+
+        .box {
+            width: 120px;
+            height: 100px;
+            background: #e8d5f5;
+            margin-bottom: 10px;
+            text-align: center;
+            line-height: 100px;
+        }
+
+        /* 3.1 Static Position */
+        .static-box {
+            position: static;
+            top: 50px;
+            left: 50px;
+        }
+
+        /* 3.2 Relative Position */
+        .relative-box {
+            position: relative;
+            top: 20px;
+            left: 30px;
+            background: #b2dfdb;
+        }
+
+        /* 3.3 Float Property */
+        .article-block {
+            overflow: hidden;
+            margin-top: 20px;
+            padding: 10px;
+        }
+
+        .float-left {
+            float: left;
+            margin-right: 15px;
+        }
+
+        .float-right {
+            float: right;
+            margin-left: 15px;
+        }
+
+        /* 3.4 Two Column Layout */
+        .container {
+            position: relative;
+            min-height: 250px;
+            background: #eeeeee;
+            margin-top: 20px;
+            padding: 15px;
+        }
+
+        .sidebar {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            width: 180px;
+            background: #d1c4e9;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+
+        .content {
+            margin-left: 210px;
+            background: #fff3cd;
+            padding: 15px;
+        }
+
+        /* 3.5 Sticky Header */
+        .header {
+            position: sticky;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: #4527a0;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            box-sizing: border-box;
+            z-index: 1000;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h2>CSS Positioning and Float Properties</h2>
+    </div>
+
+    <h2>1. Static Positioning</h2>
+
+    <div class="box static-box">Static Box</div>
+
+    <h2>2. Relative Positioning</h2>
+
+    <div class="box relative-box">Relative Box</div>
+
+    <h2>3. Float Property</h2>
+
+    <div class="article-block">
+        <img src="Screenshot 2026-12-16 114356.png"
+             alt="Flower image"
+             class="float-left"
+             width="200">
+
+        <p>
+            Images can be aligned to the left or right using the float
+            property. The text automatically flows around the image.
+            This makes the webpage layout more attractive and organized.
+        </p>
+    </div>
+
+    <h2>4. Two Column Layout</h2>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <h3>Navigation</h3>
+            <p>Home</p>
+            <p>Services</p>
+            <p>Contact</p>
+        </div>
+
+        <div class="content">
+            <h3>Website Information</h3>
+
+            <p>
+                This section contains the main information of the webpage.
+            </p>
+
+            <p>
+                The sidebar is positioned absolutely, while the parent
+                container uses relative positioning.
+            </p>
+        </div>
+
+    </div>
+
+    <h2>5. Sticky Header</h2>
+
+    <p>
+        Scroll down the page to observe how the header remains
+        at the top while browsing the webpage.
+    </p>
+
+    <p>CSS helps control the placement of HTML elements.</p>
+    <p>Static positioning follows the normal document flow.</p>
+    <p>Relative positioning moves an element from its original position.</p>
+    <p>Absolute positioning places an element relative to its positioned parent.</p>
+    <p>Float positioning allows text to wrap around images.</p>
+    <p>Sticky positioning keeps an element visible while scrolling.</p>
+    <p>These properties are useful for creating website layouts.</p>
+    <p>HTML and CSS work together to build structured webpages.</p>
+
+</body>
+</html>

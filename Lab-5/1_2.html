@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSS Effects and Animations</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f7;
+            text-align: center;
+        }
+
+        button {
+            background-color: purple;
+            color: white;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.5s;
+        }
+
+        button:hover {
+            background-color: orange;
+        }
+
+        .box {
+            width: 120px;
+            height: 120px;
+            background-color: teal;
+            margin: 50px auto;
+            animation: rotate 3s linear infinite;
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>CSS Transition and Animation Effects</h2>
+
+    <button>Move Mouse Here</button>
+
+    <h3>Rotating Square Animation</h3>
+
+    <div class="box"></div>
+
+</body>
+</html>
